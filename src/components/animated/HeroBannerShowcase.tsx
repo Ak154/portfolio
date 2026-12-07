@@ -249,7 +249,7 @@ export const HeroBannerShowcase: React.FC<HeroBannerShowcaseProps> = ({ hero, pr
                   {profile.title}
                 </p>
                 <p className={`text-xs ${t.textMuted} line-clamp-2`}>
-                  Specialized in Web Scraping Pipelines, PHP Symfony, and Full-Stack SaaS Architectures.
+                  Software Engineer specializing in Full-Stack Development, with hands-on experience building scalable SaaS applications and end-to-end web solutions.
                 </p>
               </div>
             </div>
