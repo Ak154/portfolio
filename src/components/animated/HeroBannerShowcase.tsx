@@ -248,7 +248,7 @@ export const HeroBannerShowcase: React.FC<HeroBannerShowcaseProps> = ({ hero, pr
                 <p className={`text-xs font-mono ${t.textIndigo} font-semibold`}>
                   {profile.title}
                 </p>
-                <p className={`text-xs ${t.textMuted} line-clamp-2`}>
+                <p className={`text-xs ${t.textMuted} line-clamp-3`}>
                   Software Engineer specializing in Full-Stack Development, with hands-on experience building scalable SaaS applications and end-to-end web solutions.
                 </p>
               </div>
